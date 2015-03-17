@@ -1,10 +1,10 @@
 Welcome to the PokeGit wiki!
 
 # Table of Contents
-[Chapter 1]()
-[Chapter 2]()
+[Chapter 1](1)
+[Chapter 2](2)
 
-#### Chapter 1 #####
+[1]: #### Chapter 1 #####
 Health Records System. To the users, we provide enhancements to the Food Diary system, which will allow users to track their entries more accurately, and visually consume nutritional information. To the developers, we provide a way to increase productivity by delivering improvements to the existing testing environment. Currently, it takes too long for JUnit tests to execute, and the mismatch of database engines may cause errors later on. Since HTTPUnit is becoming more and more outdated we also wish to convert these tests to a framework that provides more robustness and the ability to test javascript functionality.
 
 &nbsp;
