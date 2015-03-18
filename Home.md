@@ -1,10 +1,11 @@
 Welcome to the PokeGit wiki!
 
 # Table of Contents
-[Chapter 1](1)
-[Chapter 2](2)
+[Chapter 1](#headers)
+[Chapter 2](#headers2)
 
-[1]: #### Chapter 1 #####
+<a name="headers"/>
+#### Chapter 1 #####
 Health Records System. To the users, we provide enhancements to the Food Diary system, which will allow users to track their entries more accurately, and visually consume nutritional information. To the developers, we provide a way to increase productivity by delivering improvements to the existing testing environment. Currently, it takes too long for JUnit tests to execute, and the mismatch of database engines may cause errors later on. Since HTTPUnit is becoming more and more outdated we also wish to convert these tests to a framework that provides more robustness and the ability to test javascript functionality.
 
 &nbsp;
@@ -160,5 +161,6 @@ As part of your plan, you should lay out GitHub Milestones for each task you wil
 | **[UC1.F4]** | The user may reselect the filter by clicking a "clear filter" button, and reselecting the filter | 1-2 |
 | **[UC1.E1]** | Upon entering invalid values for date and/or food entry tags, the user is flagged with an error corresponding to the offending input | 1 |
 | **[UC2.F1]** | Create a form that allows a user to input weight goals and other demographic information, and will create a nutrition plan based on their age, weigh
+<a name="headers2"/>
 #### Chapter 2 #####
 
